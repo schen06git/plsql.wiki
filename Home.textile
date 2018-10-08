@@ -1,0 +1,19 @@
+How to use the Wiki in Github
+
+
+On GitHub, navigate to the main page of the repository.
+
+Wiki menu linkUnder your repository name, click  Wiki.
+
+Wiki new page buttonFrom the top menu bar, click New Page.
+
+Wiki markup selectionWiki pages can contain any markup that GitHub supports. 
+The default choice is Markdown, but you can use the "Edit mode" drop-down menu 
+to switch to a different markup language, such as Texttile.
+ 
+Use the text editor to add your page's content. 
+You can also use the wiki toolbar at the top for entering text using a graphical WYSIWYG editor.
+
+Enter a commit message describing the new file you’re adding.
+
+To commit your changes to the wiki, click Save Page.
